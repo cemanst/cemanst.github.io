@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Research portfolio of Stanislav Ceman, featuring robotics, edge AI, radar and wireless research."><title>Stanislav Ceman | Research Portfolio</title><link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Research portfolio of Stanislav Ceman, featuring robotics, edge AI, radar and wireless research."><title>Stanislav Ceman | Research Portfolio</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="project-logs.css"><script defer src="site.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="shell mast"><a class="brand" href="./">Stanislav Ceman</a><nav aria-label="Main"><a href="#projects">Projects</a><a href="https://github.com/cemanst">GitHub</a></nav></header>
+<header class="shell mast"><a class="brand" href="./">Stanislav Ceman</a><nav aria-label="Main"><a href="#projects">Projects</a><a href="#project-logs">Updates</a><a href="https://github.com/cemanst">GitHub</a></nav></header>
 <main id="main">
 <section class="shell hero" id="projects">
 <div class="hero-copy">
@@ -14,12 +14,9 @@
 <figure class="hero-photo"><img src="assets/gari.jpg" alt="BioSense AgRobot Gari during the FlexiGroBots field pilot" fetchpriority="high"><figcaption>BioSense AgRobot Gari · FlexiGroBots field pilot</figcaption></figure>
 </section>
 <nav class="index shell" aria-label="Project index"><a href="#maira"><span>01</span> MAiRA Conveyor</a><a href="#edge"><span>02</span> Edge Robotics</a><a href="#robo-router"><span>03</span> Robo Router</a><a href="#cradle"><span>04</span> CRADLE</a><a href="#winlab"><span>05</span> WINLAB</a></nav>
-<section class="shell current-project" aria-labelledby="current-project-title">
-  <div><p class="label">In progress</p><h2 id="current-project-title">Transformable wheel-leg robot</h2></div>
-  <div>
-    <p>Our team is developing a transformable wheel-leg robot end to end, from the wheel-leg mechanism, actuators, LiDAR, and motion sensors to the controller that decides when to roll or step over obstacles. We plan to train a world-model-based controller in MuJoCo, deploy it on the physical robot, and use logged sensor and actuator data to adapt it to real-world dynamics. We’ll benchmark the learned controller against a hand-coded switching policy on the same obstacle courses.</p>
-    <div class="links"><a href="https://github.com/cemanst/transformable-wheel-leg-robot">Project on GitHub</a></div>
-  </div>
+<section class="shell log-grid" id="project-logs" aria-label="Project updates">
+<article class="log-card" id="wheel-leg"><img src="assets/project-logs/wheel-mechanism.jpg" alt="CAD sequence of the three linked wheel segments moving" loading="lazy"><div><h2>Teaching a wheel-leg robot to drive</h2><p>Our rover’s wheels unfold into three legs. In MuJoCo, the first PPO policy is learning how to stay on a route across easy rubble. See the mechanism, test courses and reward changes.</p><a href="wheel-leg-robot.html">Read the wheel-leg project log</a></div></article>
+<article class="log-card" id="llm-pruning"><img class="pruning-cover" src="assets/project-logs/pbcp-editions.png" alt="Conflict, aligned and reference scores for three versions of model pruning" loading="lazy"><div><h2>Pruning an LLM for instruction hierarchy</h2><p>Can a smaller model follow the right instructions more often? Three rounds of Qwen experiments trace what improved, which ordinary tasks suffered and what physical pruning changes.</p><a href="llm-pruning.html">Read the LLM pruning project log</a></div></article>
 </section>
 <section class="shell project" id="maira">
 <div class="project-head">
